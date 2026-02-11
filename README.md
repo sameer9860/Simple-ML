@@ -19,7 +19,7 @@ A simple machine learning project that predicts whether a student will **Pass** 
 1. **Clone the repository**:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sameer9860/Simple-ML.git
    cd Machine
    ```
 
